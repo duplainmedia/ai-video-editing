@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+private/
+media/
+exports/
+*.prproj
+*.aep
+*.drp
+*.mov
+*.mp4
+*.mxf
+*.wav
+*.mp3
+*.m4a
+*.srt
