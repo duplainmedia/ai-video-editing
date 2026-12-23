@@ -6,7 +6,7 @@ Use these instructions when someone asks for help editing a video. If the task i
 
 1. Read [the full sports and promo prompt](editing-prompts/sports-promo.md) before making editorial decisions. It covers sports, events, testimonials, products, services, and brand films.
 2. If you only have web access, fetch the [plain Markdown prompt](https://raw.githubusercontent.com/duplainmedia/ai-video-editing/main/editing-prompts/sports-promo.md). If neither copy is readable, ask for the file.
-3. Use the user's brief and footage as the source of truth. The [sample edit](examples/open-gym.md) is fictional. Never carry its runtime, shots, copy, or branding into a real job by default.
+3. Use the user's brief and footage as the source of truth.
 
 ## Start the project
 

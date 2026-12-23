@@ -16,5 +16,3 @@ Approved music, graphics, and usage restrictions:
 Editing software, deliverables, output folder, and deadline:
 Permissions for external tools, uploads, or costs:
 ```
-
-For a filled example, see [Open Gym](../examples/open-gym.md).

@@ -2,7 +2,7 @@
 
 **Give your editing agent a creative brief and a way to work through the footage.** Start with a sports spot, a testimonial, an event recap, or a product promo.
 
-[Open the editing prompt](editing-prompts/sports-promo.md) · [Copy the brief](templates/creative-brief.md) · [See a 30-second example](examples/open-gym.md)
+[Open the editing prompt](editing-prompts/sports-promo.md) · [Copy the brief](templates/creative-brief.md)
 
 ## Start with one message
 
@@ -13,8 +13,8 @@ Read https://github.com/duplainmedia/ai-video-editing/blob/main/AGENTS.md
 and follow its sports and promo workflow. Tell me which files and editing
 tools you can access. Ask any essential questions together, then proceed.
 
-Make a 30-second vertical promo that gets first-time players to try open gym.
-My footage and logo are in the Open Gym folder in the current workspace.
+My project: [subject, audience, goal, runtime, and format]
+My footage and brand assets: [folder or file paths]
 ```
 
 **Working in a chat without GitHub access?** Paste the [full prompt](editing-prompts/sports-promo.md) and describe your project. If your editor can't access video, give it a transcript or shot log to build a paper edit.
@@ -30,7 +30,7 @@ Reading this repo gives an agent instructions. Rendering a video also requires a
 | A product demo | “Show the problem, the adjustment, and the visible result in 15 seconds.” |
 | Mostly candid moments | “Find a gesture or sound that ties the day together. Bring it back at the end.” |
 
-All four approaches use the same [sports and promo workflow](editing-prompts/sports-promo.md). The [example](examples/open-gym.md) shows how two possible hooks lead to different edits.
+All four approaches use the same [sports and promo workflow](editing-prompts/sports-promo.md).
 
 ## Before you post
 
