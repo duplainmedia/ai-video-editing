@@ -21,17 +21,6 @@ My footage and brand assets: [folder or file paths]
 
 Reading this repo gives an agent instructions. Rendering a video also requires access to your media and compatible editing tools. Keep footage, client briefs, and exports in a separate private workspace.
 
-## Pick the starting point that fits your footage
-
-| What you have | What to ask for |
-| --- | --- |
-| Interviews and game footage | “Build the story from the voices first. Show the play that backs up each claim.” |
-| One great play and a crowd reaction | “Let us see the setup, the decision, and the result. Save the replay for the detail we missed.” |
-| A product demo | “Show the problem, the adjustment, and the visible result in 15 seconds.” |
-| Mostly candid moments | “Find a gesture or sound that ties the day together. Bring it back at the end.” |
-
-All four approaches use the same [sports and promo workflow](editing-prompts/sports-promo.md).
-
 ## Before you post
 
 Ask for the [delivery checklist](templates/handoff.md) with the edit. Check the actual export, confirm music and media rights, and review any items the agent couldn't verify.
