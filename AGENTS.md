@@ -4,9 +4,12 @@ Use these instructions when someone asks for help editing a video. If the task i
 
 ## Load the workflow
 
-1. Read [the full sports and promo prompt](editing-prompts/sports-promo.md) before making editorial decisions. It covers sports, events, testimonials, products, services, and brand films.
-2. If you only have web access, fetch the [plain Markdown prompt](https://raw.githubusercontent.com/duplainmedia/ai-video-editing/main/editing-prompts/sports-promo.md). If neither copy is readable, ask for the file.
-3. Use the user's brief and footage as the source of truth.
+Choose the prompt that fits the requested edit before making editorial decisions. Follow an explicit choice from the user. For mixed briefs, choose the primary format and bring in only relevant techniques from the other prompt.
+
+- **Architectural walkthroughs** — Read the [walkthrough prompt](editing-prompts/architectural-walkthrough.md) for presenter-led tours, voiceover tours, interiors, construction and design walkthroughs. It includes its own private brief, revision workflow and export checks. [Plain Markdown](https://raw.githubusercontent.com/duplainmedia/ai-video-editing/main/editing-prompts/architectural-walkthrough.md)
+- **Sports and promos** — Read the [sports and promo prompt](editing-prompts/sports-promo.md) for sports, events, testimonials, products, services and other brand films. [Plain Markdown](https://raw.githubusercontent.com/duplainmedia/ai-video-editing/main/editing-prompts/sports-promo.md)
+
+Use the plain Markdown link if you have only web access. If neither copy is readable, ask for the selected prompt. Use the user's brief and footage as the source of truth.
 
 ## Start the project
 

@@ -1,23 +1,31 @@
 # AI Video Editing
 
-**Give your editing agent a creative brief and a way to work through the footage.** Start with a sports spot, a testimonial, an event recap, or a product promo.
+**Give your editing agent a creative brief and a way to work through the footage.**
 
-[Open the editing prompt](editing-prompts/sports-promo.md) · [Copy the brief](templates/creative-brief.md)
+## Choose an editing prompt
+
+- [Architectural walkthrough](editing-prompts/architectural-walkthrough.md) — Edit a presenter-led or narrated property tour, from the original dialogue and camera moves through motion graphics, sound and web delivery.
+- [Sports and promo](editing-prompts/sports-promo.md) — Cut a sports spot, testimonial, event recap, brand film or product promo.
+
+Each prompt includes a brief you can fill in privately. You can also [copy the general brief](templates/creative-brief.md).
 
 ## Start with one message
 
-Copy this into an agent that can read GitHub. Replace the last two lines with your project.
+Copy this into an agent that can read GitHub. Replace the bracketed fields and keep the completed brief in your private workspace.
 
 ```text
 Read https://github.com/duplainmedia/ai-video-editing/blob/main/AGENTS.md
-and follow its sports and promo workflow. Tell me which files and editing
-tools you can access. Ask any essential questions together, then proceed.
+and follow the [architectural walkthrough / sports and promo] workflow.
+Tell me which files and editing tools you can access. Ask any essential
+questions together, then proceed.
 
-My project: [subject, audience, goal, runtime, and format]
-My footage and brand assets: [folder or file paths]
+Project and goal — [subject, audience, runtime, format and style]
+Project root — [folder with footage, audio and brand assets]
+Existing edit — [project, sequence, review file and notes, if any]
+Delivery — [output folder, versions and any approved sharing]
 ```
 
-**Working in a chat without GitHub access?** Paste the [full prompt](editing-prompts/sports-promo.md) and describe your project. If your editor can't access video, give it a transcript or shot log to build a paper edit.
+**Working in a chat without GitHub access?** Paste the complete prompt for your format and describe your project. If your editor can't access video, give it a transcript or shot log to build a paper edit.
 
 Reading this repo gives an agent instructions. Rendering a video also requires access to your media and compatible editing tools. Keep footage, client briefs, and exports in a separate private workspace.
 
